@@ -170,7 +170,7 @@ Fixes #45
 - **Ask in the issue comments** - Other contributors are usually happy to help
 - **Check existing issues** - Someone might have had the same question
 - **Ask questions in your PR** - Reviewers can provide guidance
-- **Join our community** - [WhatsApp](https://chat.whatsapp.com/Ki7TMCNyu3d1Vj3TKeNEwj)
+- **Join our community** - [WhatsApp](https://chat.whatsapp.com/LUNtUMM7pNqJrVhcLmFo85)
 
 ### Common Beginner Questions
 
